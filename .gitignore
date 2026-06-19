@@ -1,0 +1,30 @@
+# ==================== Maven ====================
+target/
+*.jar
+*.war
+*.class
+
+# ==================== IDE ====================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+*.swp
+
+# ==================== OS ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================== Logs ====================
+logs/
+*.log
+
+# ==================== Env ====================
+.env
+*.env.local
